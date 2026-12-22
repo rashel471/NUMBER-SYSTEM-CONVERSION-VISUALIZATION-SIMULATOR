@@ -7,7 +7,7 @@ const fs = require("fs");
 const path = require("path");
 const { exec } = require("child_process");
 
-const PORT = Number(process.env.PORT) || 8000;
+const PORT = Number(process.env.PORT) || 3000;
 const ROOT = __dirname;
 const AUTO_OPEN = process.argv.includes("--open");
 

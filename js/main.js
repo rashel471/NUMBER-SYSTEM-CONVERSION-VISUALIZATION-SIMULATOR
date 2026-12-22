@@ -34,10 +34,6 @@
     history: {
       title: "Conversion History",
       subtitle: "Persistent localStorage log of your previous conversions"
-    },
-    about: {
-      title: "About Project",
-      subtitle: "Software architecture, documentation & developer information"
     }
   };
 

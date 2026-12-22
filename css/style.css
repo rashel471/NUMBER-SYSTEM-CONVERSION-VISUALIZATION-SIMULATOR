@@ -2171,92 +2171,6 @@ select:focus-visible,
 }
 
 /* ==========================================================================
-   ABOUT & DEVELOPER INFO
-   ========================================================================== */
-.about-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-  margin-bottom: 16px;
-}
-.about-card h4 {
-  font-size: 1.05rem;
-  margin-bottom: 10px;
-}
-.about-card p {
-  font-size: 0.9rem;
-  color: var(--text-secondary);
-  margin-bottom: 10px;
-}
-.tech-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-  margin-top: 14px;
-}
-.tech-pill {
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  font-weight: 600;
-  padding: 4px 10px;
-  border-radius: var(--radius-full);
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
-  color: var(--accent);
-}
-
-.developer-card {
-  display: flex;
-  align-items: flex-start;
-  gap: 20px;
-}
-.dev-avatar {
-  width: 64px;
-  height: 64px;
-  border-radius: 16px;
-  background: var(--gradient-brand);
-  color: #ffffff;
-  font-family: var(--font-mono);
-  font-size: 1.4rem;
-  font-weight: 800;
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
-}
-.dev-details {
-  flex: 1;
-}
-.dev-header {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 4px;
-}
-.dev-subtitle {
-  font-size: 0.85rem;
-  color: var(--text-muted);
-  margin-bottom: 16px;
-}
-.dev-meta-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-}
-.meta-label {
-  display: block;
-  font-size: 0.73rem;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--text-muted);
-  margin-bottom: 2px;
-}
-.dev-meta-grid strong {
-  font-size: 0.88rem;
-  word-break: break-word;
-}
-
-/* ==========================================================================
    Toast Notifications
    ========================================================================== */
 .toast-container {
@@ -2312,9 +2226,6 @@ select:focus-visible,
   .quiz-setup-grid {
     grid-template-columns: 1fr;
   }
-  .dev-meta-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 
 @media (max-width: 860px) {
@@ -2339,7 +2250,6 @@ select:focus-visible,
     padding: 18px 16px 32px;
   }
   .learn-grid-2,
-  .about-grid,
   .difficulty-grid {
     grid-template-columns: 1fr;
   }
@@ -2357,8 +2267,7 @@ select:focus-visible,
   .reason-grid,
   .stats-grid,
   .quiz-options,
-  .all-bases-grid,
-  .dev-meta-grid {
+  .all-bases-grid {
     grid-template-columns: 1fr;
   }
   .base-selector-row {
@@ -2368,8 +2277,7 @@ select:focus-visible,
     width: 100%;
     height: 38px;
   }
-  .summary-hero,
-  .developer-card {
+  .summary-hero {
     flex-direction: column;
     align-items: flex-start;
   }

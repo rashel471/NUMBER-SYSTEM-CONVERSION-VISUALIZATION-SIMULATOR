@@ -60,10 +60,6 @@
           <span>History</span>
           <span class="nav-badge nav-badge-muted" id="historyCountBadge">0</span>
         </button>
-        <button class="nav-item" type="button" data-section="about">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
-          <span>About Project</span>
-        </button>
       </nav>
 
       <div class="sidebar-footer">
@@ -820,80 +816,6 @@
               <h4>No conversion history yet</h4>
               <p>Successful conversions you run in the simulator will appear here automatically.</p>
               <button type="button" class="btn btn-primary btn-sm" data-goto="simulator">Open Converter</button>
-            </div>
-          </div>
-        </section>
-
-        <!-- ======================== ABOUT PROJECT ======================== -->
-        <section class="view" id="view-about" aria-labelledby="about-heading">
-          <div class="section-heading">
-            <div>
-              <h3 id="about-heading">About This Project</h3>
-              <p>Academic software engineering overview, architecture details, and developer information.</p>
-            </div>
-          </div>
-
-          <div class="about-grid">
-            <div class="card about-card">
-              <h4>Project Overview</h4>
-              <p><strong>Number System Conversion &amp; Visualization Simulator</strong> is a lightweight, zero-dependency educational web application designed to help computer science students master radix conversions between Binary (Base 2), Decimal (Base 10), Octal (Base 8), and Hexadecimal (Base 16).</p>
-              <p>Unlike ordinary calculators that only print an answer, this simulator reveals the underlying mathematical process — repeated division remainders, positional weight expansion, and direct 3-bit / 4-bit grouping — alongside interactive bit toggling and self-assessment quizzes.</p>
-              <div class="tech-pills">
-                <span class="tech-pill">HTML5</span>
-                <span class="tech-pill">CSS3 Grid &amp; Flex</span>
-                <span class="tech-pill">Vanilla JavaScript</span>
-                <span class="tech-pill">BigInt API</span>
-                <span class="tech-pill">LocalStorage</span>
-              </div>
-            </div>
-
-            <div class="card about-card">
-              <h4>Key Engineering Highlights</h4>
-              <ul class="clean-list">
-                <li><strong>Exact BigInt Arithmetic:</strong> Handles arbitrarily large integers without IEEE-754 precision loss.</li>
-                <li><strong>Strict Input Validation:</strong> Detects invalid digits, fractional points, and negative signs with clear guidance.</li>
-                <li><strong>Modular Architecture:</strong> Clean separation across <code>converter.js</code>, <code>quiz.js</code>, <code>history.js</code>, and <code>main.js</code>.</li>
-                <li><strong>100% Client-Side:</strong> Runs locally via <code>index.html</code> with no backend, database, build step, or paid APIs.</li>
-                <li><strong>Accessible &amp; Responsive:</strong> Keyboard navigation, ARIA live feedback, dark/light themes, and mobile layout.</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- Developer Information -->
-          <div class="card developer-card">
-            <div class="dev-avatar" aria-hidden="true">RA</div>
-            <div class="dev-details">
-              <div class="dev-header">
-                <h4>Developer Information</h4>
-                <span class="badge-soft">Author</span>
-              </div>
-              <p class="dev-subtitle">Academic project submission details &mdash; Green University of Bangladesh.</p>
-              <div class="dev-meta-grid">
-                <div>
-                  <span class="meta-label">Student Name</span>
-                  <strong>MD RASHEL ALI</strong>
-                </div>
-                <div>
-                  <span class="meta-label">Student ID / Roll</span>
-                  <strong>221002471</strong>
-                </div>
-                <div>
-                  <span class="meta-label">Department &amp; University</span>
-                  <strong>Department of Computer Science and Engineering, Green University of Bangladesh</strong>
-                </div>
-                <div>
-                  <span class="meta-label">Course &amp; Supervisor</span>
-                  <strong>Computer Architecture &bull; Md. Sabbir Hosen Mamun</strong>
-                </div>
-                <div>
-                  <span class="meta-label">Email</span>
-                  <strong><a href="mailto:221002471@student.green.ac.bd" style="color: var(--accent); text-decoration: none;">221002471@student.green.ac.bd</a></strong>
-                </div>
-                <div>
-                  <span class="meta-label">GitHub / Repository</span>
-                  <strong><a href="https://github.com/rashel471/NUMBER-SYSTEM-CONVERSION-VISUALIZATION-SIMULATOR" target="_blank" rel="noopener noreferrer" style="color: var(--accent); text-decoration: none;">github.com/rashel471/NUMBER-SYSTEM-CONVERSION-VISUALIZATION-SIMULATOR</a></strong>
-                </div>
-              </div>
             </div>
           </div>
         </section>
